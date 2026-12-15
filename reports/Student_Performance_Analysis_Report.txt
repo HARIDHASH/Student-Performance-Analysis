@@ -1,0 +1,74 @@
+STUDENT PERFORMANCE ANALYSIS
+==================================================
+
+1. PROJECT INTRODUCTION
+This project analyses student performance using Python, Pandas and NumPy to investigate factors associated with exam scores.
+
+2. DATASET OVERVIEW
+Total students: 6607
+Total columns: 25
+Original missing values: 235
+Remaining missing values: 0
+
+3. EXAM SCORE STATISTICS
+Average: 67.24
+Median: 67.00
+Maximum: 101
+Minimum: 55
+Standard deviation: 3.89
+Variance: 15.14
+
+4. CORRELATION WITH EXAM SCORE
+Attendance           0.581
+Hours_Studied        0.445
+Previous_Scores      0.175
+Tutoring_Sessions    0.157
+Physical_Activity    0.028
+Sleep_Hours         -0.017
+
+5. CATEGORY-WISE PERFORMANCE
+
+Motivation_Level
+Motivation_Level
+High      67.70
+Medium    67.33
+Low       66.75
+
+Parental_Involvement
+Parental_Involvement
+High      68.09
+Medium    67.10
+Low       66.36
+
+Access_to_Resources
+Access_to_Resources
+High      68.09
+Medium    67.13
+Low       66.20
+
+Teacher_Quality
+Teacher_Quality
+High      67.68
+Medium    67.10
+Low       66.75
+
+School_Type
+School_Type
+Private    67.29
+Public     67.21
+
+Peer_Influence
+Peer_Influence
+Positive    67.62
+Neutral     67.20
+Negative    66.56
+
+6. PERFORMANCE DISTRIBUTION
+Performance_Level
+Average      6415
+Good          102
+Low            68
+Excellent      22
+
+7. CONCLUSION
+The analysis examined numerical and categorical factors associated with student exam performance. The results describe patterns and relationships in the dataset, not proof of causation.
